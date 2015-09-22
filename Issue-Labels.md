@@ -16,6 +16,7 @@ Here is a quick description of the Labels that can be applied to issues and how 
 * **Need More Info** - The issue is lacking key information or is otherwise not clear. If this is a suggestion issue, please be as specific as possible. If its a bug report, you didn't provide enough information to reproduce or fix the error. Issues that continue to lack info will eventually be discarded.
 * **Question** - These issue are ones where the submitter is asking a question. Once the question is answered they will be closed.
 * **Needs Verification** - Bug reports are often given this tag when first reported. It indicated that this issue hasn't been reproduced and that only a single person has reported seeing it. It also hasn't been proven that the issue isn't the result of a cross-mod interaction. If a report remains unverified for a significant amount of time, it is typically discarded.
-* **Not my Issue** - These are bugs that are usually caused by interaction from another mod or that are misidentified as a Railcraft issue when really they are not.
+* **Not Railcraft** - These are bugs that are usually caused by interaction from another mod or that are misidentified as a Railcraft issue when really they are not.
 * **Not a Bug** - Working as intended. These issues are not open for discussion usually.
-* **Wontfix** - Might be a bug, but its either too annoying or impossible to fix. Or it is an intentional design decision. These issues are not open for discussion usually.
+* **Can't Fix** - Might be a bug, but its either too annoying or impossible to fix.
+* **Rejected** - The issue has been rejected for some reason. These issues are not open for discussion usually.
