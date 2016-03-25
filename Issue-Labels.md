@@ -8,8 +8,7 @@ Here is a quick description of the Labels that can be applied to issues and how 
  * CovertJaguar plans to fix it in the semi-near future. He probably even knows how to resolved it. Whether or not this actually happens is often up to the whims of fate though.
  * The issue is complex and needs to be resolved in a specific way.
 * **Merge Into Dev** - Your PR has been approved and has been merged into CovertJaguar's personal dev branch for testing. The PR will be closed when the dev branch gets merged into master for an official release.
-* **Bug-Major** - These are bugs which prevent normal usage of either the entire mod or significant portions of it. Consider these high priority. Any help is welcomed.
-* **Bug-Minor** - These are mostly just annoyances that can be safely ignored or worked around. Again, any help is welcomed on resolving these.
+* **Bug** - These are bugs which prevent normal usage of either the mod. Any help is welcomed.
 * **Duplicate** - These issues have been reported multiple times.
 * **Fix In Next Update** - The issue has been fixed, but only in CovertJaguar's personal dev branch, it will be merged into master eventually.
 * **Fixed** - The issue is resolved, and probably closed. This label is often forgotten when closing fixed issues.
@@ -20,3 +19,6 @@ Here is a quick description of the Labels that can be applied to issues and how 
 * **Not a Bug** - Working as intended. These issues are not open for discussion usually.
 * **Can't Fix** - Might be a bug, but its either too annoying or impossible to fix.
 * **Rejected** - The issue has been rejected for some reason. These issues are not open for discussion usually.
+* **Priority-High** These are issues that require immediate attention. They can be game breaking bugs or just the "next big thing".
+* **Priority-Medium** These are issues that deserve some attention at some point in the future, but are neither game breaking nor exciting.
+* **Priority-Low** These issues generally only affect a few people, they are neither game breaking nor glamorous.
