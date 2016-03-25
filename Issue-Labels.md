@@ -19,6 +19,6 @@ Here is a quick description of the Labels that can be applied to issues and how 
 * **Not a Bug** - Working as intended. These issues are not open for discussion usually.
 * **Can't Fix** - Might be a bug, but its either too annoying or impossible to fix.
 * **Rejected** - The issue has been rejected for some reason. These issues are not open for discussion usually.
-* **Priority-High** These are issues that require immediate attention. They can be game breaking bugs or just the "next big thing".
-* **Priority-Medium** These are issues that deserve some attention at some point in the future, but are neither game breaking nor exciting.
-* **Priority-Low** These issues generally only affect a few people, they are neither game breaking nor glamorous.
+* **Priority-High** - These are issues that require immediate attention. They can be game breaking bugs or just the "next big thing".
+* **Priority-Medium** - These are issues that deserve some attention at some point in the future, but are neither game breaking nor exciting.
+* **Priority-Low** - These issues generally only affect a few people, they are neither game breaking nor glamorous.
