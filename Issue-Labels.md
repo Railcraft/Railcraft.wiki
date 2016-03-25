@@ -5,7 +5,7 @@ Here is a quick description of the Labels that can be applied to issues and how 
 * **Enhancement** - A suggestion rather than a bug.
 * **Open Project** - This is an issue that has been approved, but is not likely to receive any attention from CovertJaguar in the near future. Others are welcomed to tackle them and can be fairly confident of them being merged into the codebase. If you wish to tackle an issue that is not labeled as an Open Project, please contact CovertJaguar first to touch base and learn of any concerns or problems with resolving the issue. There are several possible reasons that an issue has not been given the Open Project label, including:
  * The Enhancement has not been approved and may be rejected.
- * CovertJaguar plans to fix it in the semi-near future. He probably even knows how to resolved it. Whether or not this actually happens is often up to the whims of fate though.
+ * CovertJaguar plans to fix it in the semi-near future. He probably even knows how to resolve it. Whether or not this actually happens is often up to the whims of fate though.
  * The issue is complex and needs to be resolved in a specific way.
 * **Merge Into Dev** - Your PR has been approved and has been merged into CovertJaguar's personal dev branch for testing. The PR will be closed when the dev branch gets merged into master for an official release.
 * **Bug** - These are bugs which prevent normal usage of the mod. Any help is welcomed.
