@@ -8,7 +8,7 @@ Here is a quick description of the Labels that can be applied to issues and how 
  * CovertJaguar plans to fix it in the semi-near future. He probably even knows how to resolved it. Whether or not this actually happens is often up to the whims of fate though.
  * The issue is complex and needs to be resolved in a specific way.
 * **Merge Into Dev** - Your PR has been approved and has been merged into CovertJaguar's personal dev branch for testing. The PR will be closed when the dev branch gets merged into master for an official release.
-* **Bug** - These are bugs which prevent normal usage of either the mod. Any help is welcomed.
+* **Bug** - These are bugs which prevent normal usage of the mod. Any help is welcomed.
 * **Duplicate** - These issues have been reported multiple times.
 * **Fix In Next Update** - The issue has been fixed, but only in CovertJaguar's personal dev branch, it will be merged into master eventually.
 * **Fixed** - The issue is resolved, and probably closed. This label is often forgotten when closing fixed issues.
