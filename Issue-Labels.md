@@ -22,3 +22,7 @@ Here is a quick description of the Labels that can be applied to issues and how 
 * **Priority-High** - These are issues that require immediate attention. They can be game breaking bugs or just the "next big thing".
 * **Priority-Medium** - These are issues that deserve some attention at some point in the future, but are neither game breaking nor exciting.
 * **Priority-Low** - These issues generally only affect a few people, they are neither game breaking nor glamorous.
+* **Tracks** - These issues are related to different types of tracks. They might point out bugs of existing tracks or request to add new tracks, etc.
+* **Carts** - These issues are related to different types of carts. They might point out bugs of existing carts or request to add new carts, etc.
+* **Configuration** - These issues are related to the configuration of Railcraft, either the configuration does not work or suggestion to add new configuration entries, etc.
+* **Implemented** - These issues' solution have been done; however, they are still waiting to get accepted by CovertJaguar.
