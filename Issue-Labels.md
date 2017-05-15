@@ -7,6 +7,7 @@ Here is a quick description of the Labels that can be applied to issues and how 
   * The Enhancement has not been approved and may be rejected.
   * CovertJaguar plans to fix it in the semi-near future. He probably even knows how to resolve it. Whether or not this actually happens is often up to the whims of fate though.
   * The issue is complex and needs to be resolved in a specific way.
+  * This issue may belong to an older version that is not in active development. A version may still be released if there are many bugfixes made by contributors via pull requests.
 * **Merge Into Dev** - Your PR has been approved and has been merged into CovertJaguar's personal dev branch for testing. The PR will be closed when the dev branch gets merged into master for an official release.
 * **Bug** - These are bugs which prevent normal usage of the mod. Any help is welcomed.
 * **Duplicate** - These issues have been reported multiple times.
