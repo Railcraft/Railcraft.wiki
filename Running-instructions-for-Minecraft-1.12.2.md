@@ -2,7 +2,7 @@ For many of you who anticipate Railcraft for Minecraft 1.12.2, I hereby create a
 
 ### Before you begin everything
 - **Review the [License](https://github.com/Railcraft/Railcraft/blob/indev-1.12.2/LICENSE.md#source) of Railcraft: You cannot distribute jars!**
-- **When you have questions, go to [Railcraft's official Discord server](https://discord.gg/xRk8MnD) instead of opening issues here! (Comments are already disabled here)**
+- **When you have questions, go to [Railcraft's official Discord server](https://discord.gg/xRk8MnD) instead of opening issues here!**
 ### How to test run
 - Make sure you have ***[JDK 8u100+](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)*** (JDK 9+ will break Minecraft, old JDK 8 will break BuildCraft dependency) and [**Git**](https://git-scm.com)
 - Find a directory where you desire to put Railcraft folder in. I will call this directory *root* in the later parts of the guide.
