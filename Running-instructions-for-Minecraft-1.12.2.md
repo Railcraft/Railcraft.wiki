@@ -1,5 +1,3 @@
-For many of you who anticipate Railcraft for Minecraft 1.12.2, I hereby create a ticket listing instructions for running. (Yeah, markdown is a great tool for making posts)
-
 ### Before you begin everything
 - **Review the [License](https://github.com/Railcraft/Railcraft/blob/indev-1.12.2/LICENSE.md#source) of Railcraft: You cannot distribute jars!**
 - **When you have questions, go to [Railcraft's official Discord server](https://discord.gg/xRk8MnD) instead of opening issues here!**
