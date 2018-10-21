@@ -1,5 +1,7 @@
 # Issue Labels
 
+**Note: Now, labels have their built-in descriptions. This list serves to describe in detail when the built-in description cannot fulfill because of character limits.**
+
 Here is a quick description of the Labels that can be applied to issues and how they affect you:
 
 * **Enhancement** - A suggestion rather than a bug.
