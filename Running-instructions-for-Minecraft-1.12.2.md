@@ -1,5 +1,5 @@
 ### Before you begin everything
-- **Review the [License](https://github.com/Railcraft/Railcraft/blob/indev-1.12.2/LICENSE.md#source) of Railcraft: You cannot distribute jars!**
+- **Review the [License](https://github.com/Railcraft/Railcraft/blob/mc-1.12.2/LICENSE.md#source) of Railcraft: You cannot distribute jars!**
 - **When you have questions, go to [Railcraft's official Discord server](https://discord.gg/xRk8MnD) instead of opening issues here!**
 ### How to test run
 - Make sure you have [***Java Development Kit 8u100+*** (Download here)](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (Not Java Runtime Environment; JDK 9+ will break Minecraft, old JDK 8 will break BuildCraft dependency) and [**Git** (Download here)](https://git-scm.com)
@@ -7,7 +7,7 @@
 - Open Git Bash in *root*. (For Windows users, you can right click the folder and find `open Git Bash` option)
 - In the Git Bash, execute 
 ```
-git clone --branch=indev-1.12.2 --recurse-submodules https://github.com/Railcraft/Railcraft
+git clone --branch=mc-1.12.2 --recurse-submodules https://github.com/Railcraft/Railcraft
 ```
 - If you wish to run other mods with Railcraft, put mods in `Railcraft\run\mods` folder.
 - If you wish to play in online mode, create a file `gradle.properties` in `Railcraft\` directory with the following content (replace `<username>` with your Mojang login email and `<password>` with you Mojang account password)
