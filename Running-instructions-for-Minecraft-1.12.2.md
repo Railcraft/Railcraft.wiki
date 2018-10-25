@@ -1,4 +1,5 @@
 ### Before you begin everything
+- **CovertJaguar has published patron-only alphas for Minecraft 1.12.2. Visit [Patreon](https://patreon.com/CovertJaguar) to get it along with prioritized support and access to a private development channel!**
 - **Review the [License](https://github.com/Railcraft/Railcraft/blob/mc-1.12.2/LICENSE.md#source) of Railcraft: You cannot distribute jars!**
 - **When you have questions, go to [Railcraft's official Discord server](https://discord.gg/xRk8MnD) instead of opening issues here!**
 ### How to test run
