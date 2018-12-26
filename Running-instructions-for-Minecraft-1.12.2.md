@@ -11,10 +11,10 @@
 git clone --branch=mc-1.12.2 --recurse-submodules https://github.com/Railcraft/Railcraft
 ```
 - If you wish to run other mods with Railcraft, put mods in `Railcraft\run\mods` folder.
-- If you wish to play in online mode, create a file `gradle.properties` in `Railcraft\` directory with the following content (replace `<username>` with your Mojang login email and `<password>` with you Mojang account password)
+- If you wish to play in online mode, create a file `passwords.properties` in `Railcraft\` directory with the following content (replace `<username>` with your Mojang login email and `<password>` with you Mojang account password; keep the `'`(single quotes)!)
 ```
-mcUsername=<username>
-mcPassword=<password>
+mcUsername='<username>'
+mcPassword='<password>'
 ```
 - In the Git Bash, execute
 ```
