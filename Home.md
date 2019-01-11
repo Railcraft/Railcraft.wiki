@@ -1,7 +1,9 @@
 Welcome to the Railcraft Development wiki!
 
-The wiki for Railcraft **(contains outdated information)**: http://railcraft.info/wiki/
+The official wiki for Railcraft **(about gameplay, may contain outdated information)**: http://railcraft.info/wiki/
 
-Feel free to edit the dokuwiki. Don't add stuff here, as GitHub wiki is functionally limited.
+We welcome volunteers to edit the official wiki of Railcraft. The official wiki can be contributed by anyone.
 
-For the most up-to-date information, check out [Railcraft's discord server](https://discord.gg/Wr9zxmP).
+Don't document about gameplay here on the GitHub wiki. It is functionally limited.
+
+For the most up-to-date information, check out [Railcraft's discord server](https://discord.gg/VyaUt2r).
