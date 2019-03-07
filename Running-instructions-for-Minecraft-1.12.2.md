@@ -2,7 +2,7 @@
 - **CovertJaguar has published public betas for Minecraft 1.12.2 on [CurseForge](https://minecraft.curseforge.com/projects/railcraft/files). Go download there!**
 - **Be a [Patreon](https://patreon.com/CovertJaguar) to get prioritized support and access to a private development channel!**
 - **Review the [License](https://github.com/Railcraft/Railcraft/blob/mc-1.12.2/LICENSE.md#source) of Railcraft: You cannot distribute jars, and built jars will crash on load!**
-- **When you have questions, go to [Railcraft's official Discord server](https://discord.gg/VyaUt2r) instead of opening issues here!**
+- **When you have questions, go to [Railcraft's official Discord server](https://discord.gg/VyaUt2r) and ping `@liach` instead of opening issues here!**
 ### How to test run
 - Make sure you have [***Java Development Kit 8u100+*** (Download here)](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html) (Not Java Runtime Environment; JDK 9+ will break Minecraft, old JDK 8 will break BuildCraft dependency) and [**Git** (Download here)](https://git-scm.com)
 - Find a directory where you desire to put Railcraft folder in. I will call this directory *root* in the later parts of the guide.
