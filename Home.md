@@ -1,6 +1,6 @@
 Welcome to the Railcraft Development wiki!
 
-The official wiki for Railcraft **(about gameplay, may contain outdated information)**: The official one is currently at https://railcraft.towerofawesome.org/wiki
+The official wiki for Railcraft **(about gameplay, may contain outdated information)**: The official one is currently at http://railcraft.towerofawesome.org/wiki
 
 We welcome volunteers to edit the official wiki of Railcraft. The official wiki can be contributed by anyone.
 
